@@ -84,3 +84,11 @@ node tools/preview.mjs
 1. **下一步（由 GH 發布員執行）**：單線排隊執行 `gh repo create peterkuo/coffee-brew --public`、推送 `main`、啟用 GitHub Pages、線上驗收 `v001`、投遞 `directory-queue`（`beta` 標籤）並更新正式連結與 QR Code。
 2. **後續轉正（移除 `Beta`）前**：補齊其餘 16 語系 `BREW_TEXT` 與配方名稱／描述翻譯，並完成 5 角色黑盒假人驗貨（Persona QA）。
 3. **本機待實測**：於真實 iPhone/Android 手沖實測語音音量與節奏。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T13:55:59.982Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/coffee-brew（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/coffee-brew/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs coffee-brew --sync --queue` 投遞至 `webApps` 待合批收錄。
